@@ -31,7 +31,11 @@ This app helps users **find nearby blood donors**, **request blood in emergencie
 
 ## 📱 Screenshots
 
-> 📌 Add your screenshots inside `assets/screenshots/`
+> <img width="1366" height="768" alt="Screenshot 2026-04-29 at 11 48 28 PM" src="https://github.com/user-attachments/assets/3448bea4-4596-43cf-930e-f3924f3d6ce0" />
+<img width="1366" height="768" alt="Screenshot 2026-04-29 at 11 47 33 PM" src="https://github.com/user-attachments/assets/31ec9304-4cbe-4564-8c45-f6d52de67c7f" />
+<img width="1366" height="768" alt="Screenshot 2026-04-29 at 11 47 51 PM" src="https://github.com/user-attachments/assets/e50d3e0e-e85e-4572-91ec-71dfdad0b21d" />
+<img width="1366" height="768" alt="Screenshot 2026-04-29 at 11 47 43 PM" src="https://github.com/user-attachments/assets/69276413-ff90-4352-a63a-dd6f48b3c1b6" />
+
 
 <p align="center">
   <img src="assets/screenshots/home.png" width="250"/>
@@ -43,7 +47,7 @@ This app helps users **find nearby blood donors**, **request blood in emergencie
 
 ## 🎥 YouTube Demo
 
-> 📌 Replace `YOUR_VIDEO_ID` with your actual video ID
+> https://youtu.be/a1EY3LNqGuE?si=FyY4xpDvXEquSP7Y
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
