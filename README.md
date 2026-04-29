@@ -49,11 +49,7 @@ This app helps users **find nearby blood donors**, **request blood in emergencie
 
 > https://youtu.be/a1EY3LNqGuE?si=FyY4xpDvXEquSP7Y
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
-    <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg" width="600"/>
-  </a>
-</p>
+
 
 ---
 
